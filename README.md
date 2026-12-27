@@ -1,7 +1,7 @@
 # Quick Notes
 
 **Quick Notes** is a modern personal yapping web designed to capture random thoughts, endless ideas, daily reminders, and everything worth remembering all in one place.
-A simple and cozy digital workspace featuring a pastel-inspired interface, glassmorphism design, and intuitive note management tools.
+A simple and cozy digital workspace featuring a pastel inspired interface, glassmorphism design, and intuitive note management tools.
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5">
