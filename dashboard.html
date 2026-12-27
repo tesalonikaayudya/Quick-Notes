@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Dashboard — Quick Notes</title>
+  </head>
+  <body class="workspace-page app">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <header class="workspace-top glass-panel">
+      <div class="top-brand">
+        <a class="brand" href="index.html"
+          ><span class="brand-icon"
+            ><svg viewBox="0 0 32 32" fill="none">
+              <rect x="6" y="5" width="20" height="23" rx="5" />
+              <path d="M12 3v5M20 3v5M11 14h10M11 19h8M11 23h5" /></svg></span
+          ><span>Quick <b>Notes</b></span></a
+        >
+      </div>
+      <div class="top-right">
+        <button
+          class="notification-btn"
+          id="notificationBtn"
+          aria-label="Notifikasi"
+        >
+          ♧<i></i></button
+        ><span class="top-greeting" id="welcomeUser">Welcome back</span
+        ><a class="avatar" id="topAvatar" href="profile.html">Q</a>
+      </div>
+    </header>
+    <div class="workspace-layout">
+      <aside class="sidebar glass-panel">
+        <div class="sidebar-label">WORKSPACE</div>
+        <button class="btn new-note-btn" id="newNoteBtn" type="button">
+          <span>＋</span> Catatan Baru
+        </button>
+        <nav class="side-nav">
+          <a class="selected" href="dashboard.html"
+            ><span class="side-icon">▦</span> Dashboard</a
+          ><a href="dashboard.html"
+            ><span class="side-icon">▤</span> Catatan Saya</a
+          ><a class="" href="profile.html"
+            ><span class="side-icon">♙</span> Profil</a
+          ><a class="" href="trash.html"
+            ><span class="side-icon">♲</span> Tempat Sampah</a
+          >
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="sidebar-tip">
+            <span>✦</span><b>Your personal space</b>
+            <p>Ide hebat dimulai dari satu catatan kecil.</p>
+          </div>
+          <button id="logoutBtn" class="logout-btn">
+            <span>↗</span> Keluar
+          </button>
+        </div>
+      </aside>
+      <main class="workspace-main">
+        <section class="dashboard-hero glass-panel reveal">
+          <div>
+            <span class="eyebrow">YOUR PERSONAL SPACE</span>
+            <h1>
+              Halo, <span id="welcomeName">teman</span>
+              <span class="wave">✋</span>
+            </h1>
+            <p>Selamat datang kembali. Apa yang ingin kamu catat hari ini?</p>
+            <a class="hero-create-link" href="#" id="heroCreateLink"
+              >＋ Tulis ide baru</a
+            >
+          </div>
+          <div class="hero-visual-mini">
+            <div class="mini-note mini-note-one">
+              ✦<b>Dream<br />big.</b>
+            </div>
+            <div class="mini-note mini-note-two">
+              ✓<b>Make it<br />happen.</b>
+            </div>
+            <span>✧</span>
+          </div>
+        </section>
+        <section class="stats-grid reveal" aria-label="Statistik catatan">
+          <article class="stat-card stat-purple">
+            <span class="stat-icon">▤</span>
+            <div>
+              <strong id="statTotal">0</strong><small>Total Catatan</small>
+            </div>
+          </article>
+          <article class="stat-card stat-orange">
+            <span class="stat-icon">📌</span>
+            <div>
+              <strong id="statPinned">0</strong><small>Disematkan</small>
+            </div>
+          </article>
+          <article class="stat-card stat-green">
+            <span class="stat-icon">▣</span>
+            <div>
+              <strong id="statTrash">0</strong><small>Di Tempat Sampah</small>
+            </div>
+          </article>
+          <article class="stat-card stat-blue">
+            <span class="stat-icon">▦</span>
+            <div>
+              <strong id="statMonth">0</strong><small>Dibuat Bulan Ini</small>
+            </div>
+          </article>
+        </section>
+        <div class="workspace-heading">
+          <div>
+            <span class="eyebrow">YOUR COLLECTION</span>
+            <h2>Catatan Saya</h2>
+            <p>Simpan semua hal penting di satu tempat.</p>
+          </div>
+          <div class="heading-decoration">✦</div>
+        </div>
+        <div class="dashboard-tools">
+          <label class="search-box"
+            ><span>⌕</span
+            ><input
+              id="searchInput"
+              type="search"
+              placeholder="Cari judul atau isi catatan..."
+          /></label>
+          <div class="dashboard-view-tools">
+            <button
+              class="view-toggle active"
+              id="gridViewBtn"
+              title="Tampilan grid"
+            >
+              ▦</button
+            ><button class="view-toggle" id="listViewBtn" title="Tampilan list">
+              ☷</button
+            ><span class="note-counter" id="noteCount">0 notes</span>
+          </div>
+        </div>
+        <section id="notesGrid" class="notes-grid"></section>
+        <section id="emptyState" class="empty glass-panel">
+          <div class="empty-art">✎</div>
+          <h2>Belum ada catatan</h2>
+          <p>
+            Setiap ide hebat dimulai dari satu catatan. Yuk, tulis yang pertama!
+          </p>
+          <button class="btn" id="emptyCreateBtn">
+            ＋ Buat catatan pertama
+          </button>
+        </section>
+      </main>
+    </div>
+    <dialog id="noteDialog" class="note-dialog glass-panel">
+      <form id="noteForm">
+        <div class="dialog-head">
+          <div>
+            <span class="eyebrow">YOUR NEW THOUGHT</span>
+            <h2 id="dialogTitle">Catatan Baru</h2>
+          </div>
+          <button type="button" id="closeDialog" class="dialog-close">×</button>
+        </div>
+        <input id="noteId" type="hidden" /><label class="dialog-label"
+          >Judul catatan<input
+            id="noteTitle"
+            placeholder="Apa yang ingin kamu ingat?"
+            maxlength="80"
+            required /></label
+        ><label class="dialog-label"
+          >Isi catatan<textarea
+            id="noteContent"
+            rows="7"
+            placeholder="Mulai tulis di sini..."
+            required
+          ></textarea>
+        </label>
+        <div class="dialog-bottom">
+          <label class="dialog-label"
+            >Warna catatan<select id="noteColor">
+              <option value="yellow">Sunshine</option>
+              <option value="pink">Rose</option>
+              <option value="blue">Sky</option>
+              <option value="green">Mint</option>
+              <option value="lavender">Lavender</option>
+            </select></label
+          ><button class="btn" type="submit">Simpan catatan ✓</button>
+        </div>
+      </form>
+    </dialog>
+    <script src="js/main.js"></script>
+    <script src="js/notes.js"></script>
+    <script src="js/dashboard-ui.js"></script>
+    <script src="js/motion.js"></script>
+    <script>
+      document
+        .getElementById("heroCreateLink")
+        ?.addEventListener("click", (e) => {
+          e.preventDefault();
+          document.getElementById("newNoteBtn").click();
+        });
+    </script>
+  </body>
+</html>

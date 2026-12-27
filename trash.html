@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Tempat Sampah — Quick Notes</title>
+  </head>
+  <body class="workspace-page app trash-page">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <header class="workspace-top glass-panel">
+      <div class="top-brand">
+        <a class="brand" href="index.html"
+          ><span class="brand-icon"
+            ><svg viewBox="0 0 32 32" fill="none">
+              <rect x="6" y="5" width="20" height="23" rx="5" />
+              <path d="M12 3v5M20 3v5M11 14h10M11 19h8M11 23h5" /></svg></span
+          ><span>Quick <b>Notes</b></span></a
+        >
+      </div>
+      <div class="top-right">
+        <span class="top-greeting" id="welcomeUser">Welcome back</span
+        ><a class="avatar" id="topAvatar" href="profile.html">Q</a>
+      </div>
+    </header>
+    <div class="workspace-layout">
+      <aside class="sidebar glass-panel">
+        <div class="sidebar-label">WORKSPACE</div>
+        <a class="btn new-note-btn" href="dashboard.html"
+          ><span>＋</span> Lihat catatan</a
+        >
+        <nav class="side-nav">
+          <a class="" href="dashboard.html"
+            ><span class="side-icon">▦</span> Dashboard</a
+          ><a class="" href="dashboard.html"
+            ><span class="side-icon">▤</span> Catatan Saya</a
+          ><a class="" href="profile.html"
+            ><span class="side-icon">♙</span> Profil</a
+          ><a class="selected" href="trash.html"
+            ><span class="side-icon">♲</span> Tempat Sampah</a
+          >
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="sidebar-tip">
+            <span>✦</span><b>Your personal space</b>
+            <p>Ide hebat dimulai dari satu catatan kecil.</p>
+          </div>
+          <button id="logoutBtn" class="logout-btn">
+            <span>↗</span> Keluar
+          </button>
+        </div>
+      </aside>
+      <main class="workspace-main reveal">
+        <section class="page-intro glass-panel">
+          <div class="trash-symbol">♲</div>
+          <div>
+            <span class="eyebrow">YOUR ARCHIVE</span>
+            <h1>Tempat Sampah</h1>
+            <p>Catatan yang dihapus tersimpan sementara di sini.</p>
+          </div>
+        </section>
+        <div class="trash-actions">
+          <label class="select-all"
+            ><input type="checkbox" id="selectAllTrash" /> Pilih semua</label
+          >
+          <div>
+            <button class="btn btn-ghost btn-small" id="restoreSelected">
+              ↶ Pulihkan</button
+            ><button class="btn btn-danger btn-small" id="deleteSelected">
+              Hapus permanen</button
+            ><button class="btn btn-danger-soft btn-small" id="emptyTrash">
+              Kosongkan semua
+            </button>
+          </div>
+        </div>
+        <div class="dashboard-tools">
+          <label class="search-box"
+            ><span>⌕</span
+            ><input
+              id="searchInput"
+              type="search"
+              placeholder="Cari catatan yang dihapus..." /></label
+          ><span class="note-counter" id="noteCount">0 notes</span>
+        </div>
+        <section id="notesGrid" class="notes-grid"></section>
+        <section id="emptyState" class="empty glass-panel">
+          <div class="empty-art">♲</div>
+          <h2>Tempat sampah kosong</h2>
+          <p>Catatan yang kamu hapus akan muncul di sini.</p>
+          <a href="dashboard.html" class="btn">Kembali ke catatan</a>
+        </section>
+      </main>
+    </div>
+    <script src="js/main.js"></script>
+    <script src="js/trash.js"></script>
+    <script src="js/trash-ui.js"></script>
+    <script src="js/motion.js"></script>
+  </body>
+</html>

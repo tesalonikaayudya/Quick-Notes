@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Register — Quick Notes</title>
+  </head>
+  <body class="auth-page register-page">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <a class="auth-brand" href="index.html"
+      ><a class="brand" href="index.html"
+        ><span class="brand-icon"
+          ><svg viewBox="0 0 32 32" fill="none">
+            <rect x="6" y="5" width="20" height="23" rx="5" />
+            <path d="M12 3v5M20 3v5M11 14h10M11 19h8M11 23h5" /></svg></span
+        ><span>Quick <b>Notes</b></span></a
+      ></a
+    >
+    <main class="auth-shell">
+      <section class="auth-visual reveal">
+        <div class="auth-visual-orb"></div>
+        <div class="auth-illustration">
+          <div class="illus-sheet sheet-back">
+            <span>QUICK THOUGHT</span><b>Ideas<br />become<br />things.</b>
+          </div>
+          <div class="illus-sheet sheet-front">
+            <span>MY NOTES</span><b>Pick up<br />where you<br />left off.</b
+            ><i>✓ &nbsp; Keep creating</i><i>✓ &nbsp; Keep growing</i>
+          </div>
+          <div class="illus-profile">
+            <div class="profile-head"></div>
+            <div class="profile-body"></div>
+            <span>+</span>
+          </div>
+          <div class="illus-star">✦</div>
+        </div>
+        <div class="auth-visual-caption">
+          <span class="eyebrow">A LITTLE SPACE FOR BIG IDEAS</span>
+          <h2>Start your<br /><em>next chapter.</em></h2>
+          <p>Create your personal space and let your ideas grow.</p>
+        </div>
+      </section>
+      <section class="auth-card glass-panel reveal delay-2">
+        <a class="back-link" href="index.html"
+          >← <span>Kembali ke beranda</span></a
+        >
+        <div class="auth-card-brand">
+          <a class="brand" href="index.html"
+            ><span class="brand-icon"
+              ><svg viewBox="0 0 32 32" fill="none">
+                <rect x="6" y="5" width="20" height="23" rx="5" />
+                <path d="M12 3v5M20 3v5M11 14h10M11 19h8M11 23h5" /></svg></span
+            ><span>Quick <b>Notes</b></span></a
+          >
+        </div>
+        <div class="auth-heading">
+          <span class="eyebrow">LET'S GET STARTED</span>
+          <h1>Buat akun baru</h1>
+          <p>Hanya beberapa langkah menuju ruang idemu.</p>
+        </div>
+        <form id="registerForm" class="form-stack">
+          <label
+            >Nama lengkap<input
+              id="regName"
+              autocomplete="name"
+              required
+              maxlength="50"
+              placeholder="Nama kamu" /></label
+          ><label
+            >Email<input
+              id="regEmail"
+              type="email"
+              autocomplete="email"
+              required
+              placeholder="nama@email.com" /></label
+          ><label
+            >Username<input
+              id="regUsername"
+              autocomplete="username"
+              required
+              minlength="3"
+              maxlength="20"
+              placeholder="Buat username" /></label
+          ><label
+            >Password<span class="password-wrap"
+              ><input
+                id="regPassword"
+                type="password"
+                autocomplete="new-password"
+                required
+                minlength="6"
+                placeholder="Minimal 6 karakter"
+              /><button
+                class="password-toggle"
+                type="button"
+                data-toggle="regPassword"
+                aria-label="Tampilkan password"
+              >
+                ◉
+              </button></span
+            ></label
+          ><label
+            >Konfirmasi password<span class="password-wrap"
+              ><input
+                id="regConfirmPassword"
+                type="password"
+                autocomplete="new-password"
+                required
+                minlength="6"
+                placeholder="Ulangi password"
+              /><button
+                class="password-toggle"
+                type="button"
+                data-toggle="regConfirmPassword"
+                aria-label="Tampilkan konfirmasi password"
+              >
+                ◉
+              </button></span
+            ></label
+          ><button class="btn btn-wide" type="submit">
+            Buat akun <span>→</span>
+          </button>
+          <p id="registerMessage" class="message" aria-live="polite"></p>
+        </form>
+        <p class="auth-switch">
+          Sudah punya akun? <a href="login.html">Masuk sekarang</a>
+        </p>
+        <div class="auth-footnote">✦ &nbsp; Your thoughts, your space.</div>
+      </section>
+    </main>
+    <script src="js/auth.js"></script>
+    <script src="js/auth-ui.js"></script>
+    <script src="js/motion.js"></script>
+  </body>
+</html>

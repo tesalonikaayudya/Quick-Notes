@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#c9c9ff">
+  <meta name="description" content="Quick Notes — ruang sederhana untuk menyimpan ide, tugas, dan rencana.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Quick Notes — Your thoughts, your space</title>
+</head>
+<body class="landing-page">
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-three"></div>
+
+  <header class="landing-header">
+    <nav class="top-nav shell" aria-label="Navigasi utama">
+      <a class="brand" href="index.html" aria-label="Quick Notes beranda">
+        <span class="brand-icon"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="6" y="5" width="20" height="23" rx="5"/><path d="M12 3v5M20 3v5M11 14h10M11 19h8M11 23h5"/></svg></span>
+        <span>Quick<b>Notes</b></span>
+      </a>
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+      <div class="nav-links" id="landingNavLinks">
+        <a href="#use-cases">Penggunaan</a>
+        <a href="#dashboard-preview">Preview</a>
+        <a class="nav-login" href="login.html">Login</a>
+        <a class="btn btn-small" href="register.html">Get started ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero shell">
+      <div class="hero-copy reveal">
+        <span class="eyebrow"><i></i> CATAT · RENCANAKAN · PRODUKTIF</span>
+        <h1>Quick notes.<br><span>Clear mind.</span></h1>
+        <p>Simpan ide, tugas, dan hal penting dengan cepat. Semua pikiranmu punya ruang sendiri—rapi, sederhana, dan selalu siap dibuka kembali.</p>
+        <div class="hero-actions">
+          <a class="btn" href="register.html">Mulai Sekarang →</a>
+          <a class="btn btn-ghost" href="#features">Jelajahi fitur</a>
+        </div>
+        <div class="hero-proof"><div class="proof-avatars"><b>Q</b><b>N</b><b>✦</b></div><span>Ruang kecil untuk ide-ide besar.</span></div>
+      </div>
+      <div class="hero-visual reveal delay-2" aria-label="Ilustrasi dua kartu catatan">
+        <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+        <div class="glass-note note-back"><span>YOUR NEXT IDEA</span><strong>One thing<br>at a time.</strong><small>keep it simple ✦</small></div>
+        <div class="glass-note note-front"><span>MY THOUGHTS</span><strong>Make room<br>for what<br>matters.</strong><div class="fake-check"><i>✓</i><b></b></div><div class="fake-check"><i>✓</i><b></b></div><div class="fake-check"><i></i><b></b></div><small>today is a good day to begin</small></div>
+        <div class="float-chip chip-yellow">✦ <span>New idea</span></div><div class="float-chip chip-purple">✎ <span>Stay focused</span></div>
+        <div class="sparkle sparkle-one">✧</div><div class="sparkle sparkle-two">✦</div>
+      </div>
+    </section>
+
+    <section class="dashboard-showcase shell" id="dashboard-preview">
+      <div class="dashboard-mockup glass-panel reveal">
+        <aside class="mock-sidebar">
+          <div class="mock-brand"><span>▣</span> QuickNotes</div>
+          <div class="mock-nav active"><span>⌂</span> Dashboard</div>
+          <div class="mock-nav"><span>▤</span> Catatan Saya</div>
+          <div class="mock-nav"><span>♙</span> Profil</div>
+          <div class="mock-nav"><span>▧</span> Tempat Sampah</div>
+          <div class="mock-nav"><span>⇥</span> Keluar</div>
+          <div class="mock-pro"><b>♛ Quick Notes Pro</b><small>Dapatkan fitur lengkap untuk produktivitas.</small></div>
+        </aside>
+        <div class="mock-content">
+          <div class="mock-topbar"><div class="mock-search">⌕ <span>Cari catatan...</span></div><div class="mock-user-tools"><span class="mock-bell">♧<i></i></span><span class="mock-avatar">Q</span></div></div>
+          <div class="mock-welcome"><strong>Halo, Tesa! 👋</strong><small>Selamat datang di Quick Notes. Mari mulai mencatat ide-ide terbaikmu.</small></div>
+          <div class="mock-stats">
+            <div><b>▤ <strong>12</strong></b><small>Total Catatan</small></div><div><b>📌 <strong>3</strong></b><small>Disematkan</small></div><div><b>▣ <strong>2</strong></b><small>Di Tempat Sampah</small></div><div><b>▦ <strong>5</strong></b><small>Dibuat Bulan Ini</small></div>
+          </div>
+          <div class="mock-notes-title"><b>✧ Catatan Terbaru</b><span>▦☷<button type="button" class="mock-new-note" data-feature="quick">＋ Catatan Baru</button></span></div>
+          <div class="mock-note-grid">
+            <article class="mock-note yellow"><b>Rencana Penelitian</b><small>26 Des 2026</small><p>Studi tentang BMS pada kendaraan listrik...</p><em>Penelitian</em></article>
+            <article class="mock-note pink"><b>Jadwal Kuliah</b><small>25 Des 2026</small><p>Gambar Mesin, Praktik Elektronika...</p><em>Kuliah</em></article>
+            <article class="mock-note blue"><b>Ide Konten</b><small>24 Des 2026</small><p>Buat video pembelajaran Etika Profesi...</p><em>Konten</em></article>
+            <article class="mock-note green"><b>Proposal PKM</b><small>22 Des 2026</small><p>Pengembangan komposit kampas rem...</p><em>Proposal</em></article>
+          </div>
+        </div>
+      </div>
+      <div class="dashboard-caption reveal delay-2">
+        <span class="caption-spark">⁕</span>
+        <h2>Everything you need,<br>in one little space.</h2>
+        <p>Kelola semua ide, rencana, dan catatanmu dengan lebih mudah, rapi, dan menyenangkan.</p>
+        <ul><li>Catat cepat & praktis</li><li>Atur dengan warna</li><li>Sematkan yang penting</li><li>Akses kapan saja di browser ini</li></ul>
+      </div>
+    </section>
+
+    <section class="features-section shell" id="features">
+      <div class="section-heading reveal">
+        <span class="section-kicker">FITUR UNGGULAN</span>
+        <h2>Everything Made Simple.</h2>
+        <p>Fitur sederhana yang membantu ide-ide penting tetap tertata.</p>
+      </div>
+      <div class="interactive-features">
+        <button class="interactive-feature feature-purple reveal" type="button" data-feature="quick" aria-haspopup="dialog">
+          <span class="feature-icon-large"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h7l-1 8 10-13h-7l0-7Z"/></svg></span>
+          <strong>Quick Capture</strong><span>Catat ide, tugas, dan rencana dengan cepat.</span><small>Pelajari fitur <b>↗</b></small>
+        </button>
+        <button class="interactive-feature feature-pink reveal delay-2" type="button" data-feature="color" aria-haspopup="dialog">
+          <span class="feature-icon-large"><svg viewBox="0 0 24 24" fill="none"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></svg></span>
+          <strong>Colorful Notes</strong><span>Bedakan catatan dengan pilihan warna.</span><small>Pelajari fitur <b>↗</b></small>
+        </button>
+        <button class="interactive-feature feature-blue reveal" type="button" data-feature="search" aria-haspopup="dialog">
+          <span class="feature-icon-large"><svg viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="7.3"/><path d="m16.2 16.2 5 5"/></svg></span>
+          <strong>Smart Search</strong><span>Temukan catatan tanpa mencari satu per satu.</span><small>Pelajari fitur <b>↗</b></small>
+        </button>
+        <button class="interactive-feature feature-green reveal delay-2" type="button" data-feature="pin" aria-haspopup="dialog">
+          <span class="feature-icon-large"><svg viewBox="0 0 24 24" fill="none"><path d="m16 3 5 5-4 1-4 4 1 4-2 2-4-6-5-5 2-2 4 1 4-4 3 0Z"/><path d="m8 16-5 5"/></svg></span>
+          <strong>Pin Important</strong><span>Sematkan catatan penting agar mudah ditemukan.</span><small>Pelajari fitur <b>↗</b></small>
+        </button>
+      </div>
+      <p class="feature-hint reveal"><span>✦</span> Klik salah satu fitur untuk melihat cara kerjanya.</p>
+    </section>
+
+    <section class="use-cases-section shell" id="use-cases">
+      <div class="section-heading reveal"><span class="section-kicker">PENGGUNAAN</span><h2>What Will You Write Today?</h2><p>Quick Notes cocok untuk berbagai kebutuhanmu.</p></div>
+      <div class="use-case-grid">
+        <article class="use-case-card reveal"><span class="use-case-icon study">♧</span><div><strong>Study Notes</strong><p>Catatan kuliah, rangkuman, dan persiapan ujian.</p></div></article>
+        <article class="use-case-card reveal delay-2"><span class="use-case-icon work">▣</span><div><strong>Work Ideas</strong><p>Ide pekerjaan, rencana proyek, dan to-do list.</p></div></article>
+        <article class="use-case-card reveal"><span class="use-case-icon creative">♧</span><div><strong>Creative Ideas</strong><p>Simpan ide kreatif kapan saja saat muncul.</p></div></article>
+        <article class="use-case-card reveal delay-2"><span class="use-case-icon planning">▦</span><div><strong>Daily Planning</strong><p>Rencana harian, target, dan aktivitas penting.</p></div></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="landing-footer shell">
+    <div class="footer-main"><a class="brand" href="index.html"><span class="brand-icon"><svg viewBox="0 0 32 32" fill="none"><rect x="6" y="5" width="20" height="23" rx="5"/><path d="M12 3v5M20 3v5M11 14h10M11 19h8"/></svg></span><span>Quick<b>Notes</b></span></a><span class="footer-tagline">Ruang kecil untuk ide-ide besar.</span><nav></nav></div>
+    <div class="footer-bottom"><span>© 2026 Quick Notes. All rights reserved.</span><span>Made for your little ideas <b>✦</b></span></div>
+  </footer>
+
+  <dialog class="feature-dialog" id="featureDialog" aria-labelledby="featureDialogTitle">
+    <div class="feature-dialog-inner">
+      <button class="dialog-close" type="button" id="featureDialogClose" aria-label="Tutup">×</button>
+      <div class="feature-dialog-icon" id="featureDialogIcon"></div>
+      <span class="dialog-eyebrow">KENALI FITUR QUICK NOTES</span>
+      <h2 id="featureDialogTitle">Quick Capture</h2>
+      <p class="feature-dialog-description" id="featureDialogDescription"></p>
+      <div class="feature-demo" id="featureDemo"></div>
+      <ul class="feature-benefits" id="featureBenefits"></ul>
+      <a class="btn feature-dialog-cta" id="featureDialogCta" href="register.html">Coba Quick Notes →</a>
+    </div>
+  </dialog>
+
+  <script src="js/motion.js"></script>
+  <script src="js/landing.js"></script>
+</body>
+</html>

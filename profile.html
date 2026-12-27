@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Profil — Quick Notes</title>
+  </head>
+  <body class="workspace-page app profile-page">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <header class="workspace-top glass-panel">
+      <div class="top-brand">
+        <a class="brand" href="index.html"
+          ><span class="brand-icon"
+            ><svg viewBox="0 0 32 32" fill="none">
+              <rect x="6" y="5" width="20" height="23" rx="5" />
+              <path d="M12 3v5M20 3v5M11 14h10M11 19h8M11 23h5" /></svg></span
+          ><span>Quick <b>Notes</b></span></a
+        >
+      </div>
+      <div class="top-right">
+        <span class="top-greeting" id="welcomeUser">Welcome back</span
+        ><a class="avatar" id="topAvatar" href="profile.html">Q</a>
+      </div>
+    </header>
+    <div class="workspace-layout">
+      <aside class="sidebar glass-panel">
+        <div class="sidebar-label">WORKSPACE</div>
+        <a class="btn new-note-btn" href="dashboard.html"
+          ><span>＋</span> Lihat catatan</a
+        >
+        <nav class="side-nav">
+          <a class="" href="dashboard.html"
+            ><span class="side-icon">▦</span> Dashboard</a
+          ><a class="" href="dashboard.html"
+            ><span class="side-icon">▤</span> Catatan Saya</a
+          ><a class="selected" href="profile.html"
+            ><span class="side-icon">♙</span> Profil</a
+          ><a class="" href="trash.html"
+            ><span class="side-icon">♲</span> Tempat Sampah</a
+          >
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="sidebar-tip">
+            <span>✦</span><b>Your personal space</b>
+            <p>Ide hebat dimulai dari satu catatan kecil.</p>
+          </div>
+          <button id="profileLogout" class="logout-btn">
+            <span>↗</span> Keluar
+          </button>
+        </div>
+      </aside>
+      <main class="workspace-main profile-main reveal">
+        <section class="workspace-heading">
+          <div>
+            <span class="eyebrow">ACCOUNT SETTINGS</span>
+            <h2>Profil Saya</h2>
+            <p>Kelola informasi akun Quick Notes milikmu.</p>
+          </div>
+        </section>
+        <section class="profile-panel glass-panel">
+          <div class="profile-cover"></div>
+          <div class="profile-content">
+            <div class="profile-avatar-wrap">
+              <div class="profile-avatar" id="profileAvatar">Q</div>
+              <label
+                class="avatar-upload"
+                for="avatarInput"
+                title="Ganti foto profil"
+                >📷</label
+              ><input
+                type="file"
+                id="avatarInput"
+                accept="image/*"
+                hidden
+              /><span class="avatar-status"></span>
+            </div>
+            <div class="profile-title">
+              <h2>Informasi Akun</h2>
+              <p>Pastikan informasi akunmu selalu terbaru.</p>
+            </div>
+            <form id="profileForm" class="profile-form">
+              <label
+                >Nama lengkap<input
+                  id="profileName"
+                  required
+                  maxlength="50" /></label
+              ><label
+                >Email<input id="profileEmail" type="email" required /></label
+              ><label>Username<input id="profileUsername" disabled /></label>
+              <div class="profile-actions">
+                <button class="btn" type="submit">▣ Simpan Perubahan</button
+                ><button class="btn btn-ghost" type="button" id="cancelProfile">
+                  ↻ Batal
+                </button>
+                <p id="profileMessage" class="message" aria-live="polite"></p>
+              </div>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="js/main.js"></script>
+    <script src="js/motion.js"></script>
+  </body>
+</html>
