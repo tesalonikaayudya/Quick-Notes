@@ -44,15 +44,16 @@ A simple and cozy digital workspace featuring a pastel-inspired interface, glass
 
 | Preview | Description |
 |:---:|:---|
-| <img src="landing.png" width="650"> | **Landing Page** |
-| <img src="preview.png" width="650"> | **Application Preview** |
-| <img src="features.png" width="650"> | **Features Section** |
-| <img src="footer.png" width="650"> | **Footer Section** |
-| <img src="login.png" width="650"> | **Login Page** |
-| <img src="register.png" width="650"> | **Register Page** |
-| <img src="dashboard1.png" width="650"> | **Dashboard** |
-| <img src="dashboard2.png" width="650"> | **Dashboard Features** |
-| <img src="profile.png" width="650"> | **Profile Page** |
-| <img src="trash.png" width="650"> | **Trash Management** |
+| <img src="./screenshots/landing.png" width="650"> | **Landing Page** |
+| <img src="./screenshots/preview.png" width="650"> | **Application Preview** |
+| <img src="./screenshots/features.png" width="650"> | **Features Section** |
+| <img src="./screenshots/footer.png" width="650"> | **Footer Section** |
+| <img src="./screenshots/login.png" width="650"> | **Login Page** |
+| <img src="./screenshots/register.png" width="650"> | **Register Page** |
+| <img src="./screenshots/dashboard1.png" width="650"> | **Dashboard** |
+| <img src="./screenshots/dashboard2.png" width="650"> | **Dashboard Features** |
+| <img src="./screenshots/profile.png" width="650"> | **Profile Page** |
+| <img src="./screenshots/trash.png" width="650"> | **Trash Management** |
+
 
 
