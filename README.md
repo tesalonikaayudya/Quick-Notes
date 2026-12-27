@@ -1,6 +1,6 @@
 # Quick Notes
 
-**Quick Notes** is a modern personal yapping web designed to capture random thoughts, endless ideas, daily reminders, and everything worth remembering — all in one place.
+**Quick Notes** is a modern personal yapping web designed to capture random thoughts, endless ideas, daily reminders, and everything worth remembering all in one place.
 A simple and cozy digital workspace featuring a pastel-inspired interface, glassmorphism design, and intuitive note management tools.
 
 <p>
